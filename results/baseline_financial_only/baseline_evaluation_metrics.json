@@ -1,0 +1,23 @@
+{
+  "overall": {
+    "accuracy": 0.608,
+    "macro_precision": 0.72,
+    "macro_recall": 0.5061,
+    "macro_f1": 0.5189,
+    "samples": 3589
+  },
+  "financial_domain": {
+    "accuracy": 0.8804,
+    "macro_precision": 0.841,
+    "macro_recall": 0.8588,
+    "macro_f1": 0.8495,
+    "samples": 1789
+  },
+  "general_domain": {
+    "accuracy": 0.3372,
+    "macro_precision": 0.6115,
+    "macro_recall": 0.3372,
+    "macro_f1": 0.1768,
+    "samples": 1800
+  }
+}
